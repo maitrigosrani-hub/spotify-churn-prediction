@@ -1,0 +1,5 @@
+data/mini_sparkify_event_data.json
+*.zip
+.DS_Store
+.ipynb_checkpoints/
+.Rhistory
